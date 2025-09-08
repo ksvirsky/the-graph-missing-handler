@@ -75,10 +75,10 @@
     web3-eth-abi "4.4.1"
     yaml "2.8.0"
 
-"@graphprotocol/graph-ts@0.37.0":
-  version "0.37.0"
-  resolved "https://registry.yarnpkg.com/@graphprotocol/graph-ts/-/graph-ts-0.37.0.tgz#ad5e9bc24a099db336e6488e37d5bd5283501a39"
-  integrity sha512-3xp/sO8zFDBkX44ydGB87ow5Cyrfr/SAm/cWzIRzUVL7ROw0KUyFBG1xj4KKlMnAod7/RL99zChYquC15H4Oqg==
+"@graphprotocol/graph-ts@0.38.1":
+  version "0.38.1"
+  resolved "https://registry.yarnpkg.com/@graphprotocol/graph-ts/-/graph-ts-0.38.1.tgz#15ce26672e9ddefd97c09e8c876810bd52390fbf"
+  integrity sha512-CEE2mJugPuukPugMY4bJRW8t8lOqdNa6Y3Oc0x8xc0EwidjF1LRBcfbuC5Ep5gfvWILNC/IQTT1p+QYW8cz4Hw==
   dependencies:
     assemblyscript "0.27.31"
 
