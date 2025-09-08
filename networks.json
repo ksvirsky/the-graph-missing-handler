@@ -1,0 +1,8 @@
+{
+  "mainnet": {
+    "Contract": {
+      "address": "0x3aDB52744E7214dab26b64d911Ab8EfE69779228",
+      "startBlock": 0
+    }
+  }
+}
